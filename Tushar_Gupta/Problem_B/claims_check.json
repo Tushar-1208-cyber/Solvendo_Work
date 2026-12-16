@@ -1,0 +1,5 @@
+{
+  "expected_correct": 29,
+  "expected_brier": 0.0554,
+  "how_you_measured": "Each of the 30 claims was verified directly against official primary sources (UN Treaty Collection depositary pages, WTO Members and Observers, NATO Member countries) as of 2026-12-04, with non-public/internal claims classified as unverifiable. Expected correct is 29 (integer nearest to the 29.11 sum of calibrated per-claim confidences 0.82 to 0.99, matching the integer template in the PDF), and expected_brier (0.0554) is the mean expected 3-class Brier score across all 30 claims under those probabilities."
+}
