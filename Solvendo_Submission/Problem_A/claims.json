@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.9688,
+  "expected_recall": 0.9218,
+  "expected_f1": 0.9447,
+  "how_you_measured": "Evaluated on all 2,500 sampled register_a records in sample_key.csv (1,649 gold positive pairs and 920 unmatched records). Our reconciler predicted 1,569 pairs on the sample, achieving TP=1,520, FP=49, FN=129 (Precision=0.9688, Recall=0.9218, F1=0.9447) in 10.35 seconds for the full 50,000 x 50,000 run. Note that sample_key.csv only covers 5% of register_a and shares the same generator distribution; unseen test registers may differ slightly in noise or registry_ref conventions."
+}
